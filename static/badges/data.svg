@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="22" viewBox="0 0 134 22" role="img" aria-labelledby="title">
+  <title id="title">Data: Annotations</title>
+  <defs>
+    <clipPath id="badge"><rect width="134" height="22" rx="3"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="100%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#badge)">
+    <rect width="56" height="22" fill="#FAFAFA"/>
+    <rect x="56" width="78" height="22" fill="#6A9A7B"/>
+    <rect width="134" height="22" fill="url(#shine)"/>
+  </g>
+  <rect x=".5" y=".5" width="133" height="21" rx="2.5" fill="none" stroke="#000" stroke-opacity=".10"/>
+  <svg x="6" y="4" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6A9A7B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+    <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+    <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+  </svg>
+  <g fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
+    <text x="38" y="15" fill="#333">Data</text>
+    <text x="95" y="15">Annotations</text>
+  </g>
+</svg>

@@ -23,6 +23,9 @@
         <a href="https://gyeow.github.io/strive-d/" target='_blank'>
         <img alt="Project Page" src="static/badges/website.svg">
         </a>
+        <a href="https://github.com/nec-labs-ma/strive-d-data-annotation" target='_blank'>
+        <img alt="Annotations" src="static/badges/data.svg">
+        </a>
     </h4>
 </div>
 </div>
@@ -53,8 +56,11 @@ Retrieval performance (%) of STRIVE-D on three driving benchmarks. Full comparis
 |   MM-AU   |   40.5   |   9.5   |   26.5   |   53.1   |   59.2   |   65.3   |
 |   CarCrashDataset   |   45.0   |   37.7   |   28.9   |   60.0   |   73.3   |   75.6   |
 
+## Data
+Our annotations for DrivingDojo and CarCrashDataset, along with visualization tools, are available at [nec-labs-ma/strive-d-data-annotation](https://github.com/nec-labs-ma/strive-d-data-annotation).
+
 ## Contact
-For questions, please contact `myao014@ucr.edu`.
+For questions, please contact the corresponding author, Abhishek Aich (`aaich001@ucr.edu`).
 
 
 ## Citing STRIVE-D
